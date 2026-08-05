@@ -1,0 +1,14 @@
+>python is a interpreter language
+>it is easy to learn
+>simple syntax
+Python: Key Points
+Easy to Learn – Python has a simple and readable syntax, making it beginner-friendly.
+High-Level Language – You don't need to manage low-level details like memory allocation.
+Interpreted Language – Python code is executed line by line without compilation.
+Object-Oriented – Supports classes and objects for building reusable programs.
+Dynamically Typed – You don't need to declare variable data types explicitly.
+Portable – Python programs run on Windows, Linux, macOS, and other operating systems with little or no modification.
+Open Source – Python is free to use, modify, and distribute.
+Large Standard Library – Includes built-in modules for file handling, networking, mathematics, databases, and more.
+Extensive Third-Party Libraries – Thousands of packages are available for AI, machine learning, web development, data science, automation, and more.
+Versatile – Used in web development, data analysis, machine learning, automation, scripting, game development, cybersecurity, and scientific computing.

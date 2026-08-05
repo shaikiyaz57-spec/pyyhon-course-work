@@ -1,0 +1,55 @@
+IDENTIFIER
+----------
+1.contains uppercase,lowercase,digits,_
+2.no special characters
+3.identifier can starts with uppercase, lowercase,_
+4.key words are not allowed
+5.case sensitive
+
+VARIABLES
+--------
+1.contains uppercase,lowercase,digits,_
+2.no special characters
+3.identifier can starts with uppercase, lowercase,_
+4.key words are not allowed
+5.case sensitive
+
+KEYWORDS
+----------
+False
+None
+True
+and
+as
+assert
+async
+await
+break
+class
+continue
+def
+del
+elif
+else
+except
+finally
+for
+from
+global
+if
+import
+in
+is
+lambda
+nonlocal
+not
+or
+pass
+raise
+return
+try
+while
+with
+yield
+match
+case
