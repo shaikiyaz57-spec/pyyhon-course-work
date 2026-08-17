@@ -1,0 +1,28 @@
+conditional statements
+----------------------
+1.simpleif
+2.if else
+3.elif ladder
+4.nested if
+----------------------
+if cond:
+   #stms t
+----------------------
+if cond:
+   #stms t
+else:
+   #stms f
+------------------
+if cond1:
+   #s1
+elif cond2:
+   #s2
+.......
+if cond:
+   #s1
+if cond2:
+   #s2
+else cond3:
+  # s3
+else cond4:
+   #s4
